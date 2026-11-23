@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Scraper Output Data & Downloads
+WIN/
+outputs/
+temp_process/
+downloaded_reels/
+logo_test_debug/
+scratch/
+*.csv
+*.xlsx
+
+# Logs
+*.log
+tunnel_log.txt
+logggs.txt
+
+# State & Cache Files
+*_state.json
+session_status.json
+
+# Session Credentials & Pools (Keep private & avoid GitHub secret scanning)
+sessions/*
+!sessions/.gitkeep
+facebook_sessions/*
+!facebook_sessions/.gitkeep
+sessions_backup*/
+facebook_sessions_backup*/
+sessions_flagged_backup*/
+*b64.txt
+pool_5accs_b64.txt
+fb_pool_b64.txt
+fb_active_b64.txt
+
+# Secrets & Environment
+.env
